@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_5.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-cloud-sun"></i> Weather App</h1>
+            <p>Get current weather and forecast for any location</p>
+        </div>
+        
+        <div class="app-content">
+            <div class="search-container">
+                <input type="text" class="search-input" id="locationInput" placeholder="Enter city name or zip code...">
+                <button class="location-btn" id="locationBtn" title="Use my location">
+                    <i class="fas fa-location-arrow"></i>
+                </button>
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+            
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Fetching weather data...</p>
+            </div>
+            
+            <div class="error-message" id="errorMessage">
+                <p id="errorText"></p>
+            </div>
+            
+            <div class="weather-display" id="weatherDisplay">
+                <div class="current-weather" id="currentWeather">
+                    <div class="weather-main">
+                        <div class="weather-icon" id="weatherIcon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="temperature" id="temperature">24°C</div>
+                    </div>
+                    
+                    <div class="weather-details">
+                        <div class="location" id="location">New York, US</div>
+                        <div class="description" id="description">Sunny</div>
+                        <div class="detail" id="feelsLike">Feels like: 25°C</div>
+                        <div class="detail" id="humidity">Humidity: 65%</div>
+                        <div class="detail" id="windSpeed">Wind: 10 km/h</div>
+                    </div>
+                </div>
+                
+                <h2 style="margin-bottom: 15px; color: #2c3e50;">5-Day Forecast</h2>
+                <div class="forecast-container" id="forecastContainer">
+                    <!-- Forecast cards will be inserted here -->
+                </div>
+                
+                <h2 style="margin-bottom: 15px; color: #2c3e50;">Additional Information</h2>
+                <div class="additional-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Max Temperature</h3>
+                            <p id="maxTemp">28°C</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-temperature-low"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Min Temperature</h3>
+                            <p id="minTemp">18°C</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Pressure</h3>
+                            <p id="pressure">1013 hPa</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="info-text">
+                            <h3>Visibility</h3>
+                            <p id="visibility">10 km</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Weather data provided by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap API</a></p>
+            <p>Presented by Riya • Weather App Task</p>
+        </div>
+    </div>
+
+    <script src="script_5.js"></script>
+</body>
+</html>
